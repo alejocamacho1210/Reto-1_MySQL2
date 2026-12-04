@@ -15,7 +15,7 @@ INSERT INTO productos (nombre, precio) VALUES
 ('Auriculares', 65.75),
 ('Mousepad XL', 20.00);
 
-DELIMITER 
+DELIMITER $
 
 CREATE PROCEDURE venderProducto(
     IN p_producto_id INT,
@@ -29,7 +29,7 @@ BEGIN
     WHERE id = p_producto_id;
 
     SET p_beneficio_acumulado = p_beneficio_acumulado + v_precio;
-END 
+END$
 
 DELIMITER ;
 
